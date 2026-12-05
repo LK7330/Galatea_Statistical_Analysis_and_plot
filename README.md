@@ -1,5 +1,8 @@
 # GALATEA Sediment Trap — Microplastic & Fiber Flux Analysis
 
+## IMPORTANT NOTE
+Raw Data are under NDA agreement. 
+
 Analysis of microplastic and textile fiber sedimentation flux in the
 Ionian Sea, collected with a moored sediment trap off the east coast of
 Sicily (near Catania / Mount Etna). This repository contains the data
